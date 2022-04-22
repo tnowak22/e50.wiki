@@ -2,5 +2,5 @@
     * [Getting Started](Getting%20Started)
     * [System Overview](System%20Overview)
 * [Python]
-    *[Windows PC](Python%20PC)
+    *[Windows](Python%20PC)
 
