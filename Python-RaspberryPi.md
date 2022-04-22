@@ -39,7 +39,7 @@ Now, we need to activate the environment before we begin installing packages. Th
 
 You will notice that the environment name will be shown in parantheses next to the user and hostname in the terminal window. To deactivate, simply run `deactivate`. The terminal will look something like this:
 
-![](images/activate.PNG)
+![](https://github.com/tnowak22/e50/blob/testing/wiki/images/activate.PNG)
 
 ***
 
@@ -55,7 +55,7 @@ The `RPi.GPIO` library will allow us to control the motor using the Raspberry Pi
 ***
 NOTE: There seems to be a bug with Python version 3.9.2 and installing the RPi.GPIO package. It can be remedied by running `export CFLAGS=-fcommon` in the terminal before installing the RPi.GPIO library. An image is included of a successfull installation.
 
-![](./images/error.PNG)
+![](https://github.com/tnowak22/e50/blob/testing/wiki/images/error.PNG)
 
 ***
 
