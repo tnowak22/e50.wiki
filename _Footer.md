@@ -5,5 +5,5 @@
     * [Windows](Python%20PC)
     * [RaspberryPi](Python%20RaspberryPi)
 * Raspberry Pi Setup
-    * [Installing Raspian]
-    * [Gadget Mode]
+    * [Installing Raspian](Installing%20Raspian)
+    * [Gadget Mode](Gadget%20Mode)
