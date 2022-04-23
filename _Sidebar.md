@@ -7,4 +7,7 @@
 * Raspberry Pi Setup
     * [Installing Raspian](Installing%20Raspian)
     * [Gadget Mode](Gadget%20Mode)
+* Script Usage
+    * [Main Script]
+    * [Motor Scripts]
 
