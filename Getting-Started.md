@@ -8,7 +8,7 @@ This wiki contains the documentation for setting up the software side of the pro
 
 4.  Set up the python environment on the PC ([see here](Python%20PC))
 
-    * ensure that you install the bonjour print services ([located at the bottom of this wiki article](Gadget%20Mode))
+    * ensure that you install the bonjour print services ([see: "Connecting Through Windows" at the bottom of this article](Gadget%20Mode))
     * once bonjour print services are installed, you will need to restart your PC
 
 5.  Run the python script according to the usage page ([see here](/script/README.md))
