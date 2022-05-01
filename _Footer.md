@@ -1,7 +1,7 @@
 * [Home](Home)
     * [Getting Started](Getting%20Started)
     * [System Overview](System%20Overview)
-* Python
+* Python Setup
     * [Windows](Python%20PC)
     * [RaspberryPi](Python%20RaspberryPi)
 * Raspberry Pi Setup
