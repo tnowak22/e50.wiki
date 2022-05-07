@@ -10,4 +10,4 @@
     * [SSH Keys](SSH%20Keys)
 * Script Usage
     * [Main Script](main_control.py%20Usage)
-    * [Motor Scripts]
+    * [Motor Scripts](Motor-Scripts)
