@@ -4,7 +4,7 @@ This wiki contains the documentation for setting up the software side of the pro
 
 2.  Install the Shockline Software on the PC you want to collect data ([link to shockline software](https://www.anritsu.com/en-US/test-measurement/support/downloads/software/dwl18844))
 
-3.  Clone the github repository onto that same PC
+3.  Clone the github repository onto that same PC ([see: "Cloning the Repository" on the main GitHub page](https://github.com/tnowak22/e50))
 
 4.  Set up the python environment on the PC ([see here](Python%20PC))
 
