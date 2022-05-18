@@ -31,5 +31,8 @@ Finally, we can connect to the Raspberry Pi through ssh from the PC using:
 ssh pi@raspberrypi.local
 ```
 
-The `.local` extension is necessary to connect to usb connected devices. As usual, replace your user and hostname appropriately. If you are booting up for the first time, then the default user is `pi` and the default hostname is `raspberrypi`.
+The `.local` extension is necessary* to connect to usb connected devices. Replace your username and hostname appropriately. If you are booting up for the first time, then the default user is `pi` and the default hostname is `raspberrypi`.
+
+* To my knowledge the `.local` extension is _supposed_ to be necessary. _However_, I realized that this is not true. From our tests on a personal computer, we were able to successfully login to the raspberry pi with _and_ without the `.local` extension.
+
 ***
